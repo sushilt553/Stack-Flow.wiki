@@ -1,0 +1,60 @@
+
+  {
+   entities: {
+    questions: {
+      1: {
+        id: 1,
+        title: "Programming",
+        body: "What is programming?",
+        authorId: 3,
+        answerIds: [1, 2],
+        voteCount: 12
+      },
+      2: {
+        id: 2,
+        title: "JavaScript",
+        body: "What is JavaScript?",
+        authorId: 1,
+        answerIds: [3, 4],
+        voteCount: -12
+      }
+    },
+    answers: {
+      1: {
+        id: 1,
+        body: "Programming helps to build applications.",
+        authorId: 2,
+        questionId: 1,
+        voteCount: 2
+      },
+      2: {
+        id: 2,
+        body: "JavaScript is a programming language.",
+        authorId: 3,
+        questionId: 4,
+        voteCount: -3  
+      }
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "test12345",
+        authoredQuestionIds: [1, 2],
+        authoredAnswerIds: [2, 4]
+      },
+      2: {
+        id: 2,
+        username: "hunter12",
+        authoredQuestionIds: [3, 4],
+        authoredAnswerIds: [3, 5]
+      },
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Invalid username or password"]
+  },
+  session: { currentUserId: 3 }
+}

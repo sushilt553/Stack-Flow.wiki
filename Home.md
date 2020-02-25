@@ -3,3 +3,5 @@ Welcome to the Stack-Flow wiki!
 Stack Flow (Stack Overflow clone) is a site for programmers which features questions and answers on a wide range of topics in computer programming. People can ask questions and also answer the questions related to computer programming.
 
 [MVP List](https://github.com/sushilt553/Stack-Flow/wiki/MVP-List)
+
+[Database Schema](https://github.com/sushilt553/Stack-Flow/wiki/Database-Schema)

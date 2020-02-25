@@ -5,3 +5,5 @@ Stack Flow (Stack Overflow clone) is a site for programmers which features quest
 [MVP List](https://github.com/sushilt553/Stack-Flow/wiki/MVP-List)
 
 [Database Schema](https://github.com/sushilt553/Stack-Flow/wiki/Database-Schema)
+
+[Sample State](https://github.com/sushilt553/Stack-Flow/wiki/Sample-State)

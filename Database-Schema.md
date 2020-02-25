@@ -1,5 +1,5 @@
 
-**Users**
+# **`users`**
 
 | column name     | data type | details                     |
 |-----------------|-----------|-----------------------------|
@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-**Questions**
+# **`questions`**
 
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
@@ -26,7 +26,7 @@
 
 `author_id` references `users`
 
-**Categories**
+# **`categories`**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -37,7 +37,7 @@
 | `updated_at`  | datetime  | not null              |
 
 
-**Answers**
+# **`answers`**
 
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
@@ -55,7 +55,7 @@ joins table with `users`, `questions`
 
 `question_id` references `questions`
 
-**Votes**
+# **`votes`**
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -63,10 +63,13 @@ joins table with `users`, `questions`
 | `voter_id`     | integer   | not null, foreign key, indexed |
 | `votable_type` | string    | not null, indexed              |
 | `votable_id`   | bigint   | not null, foreign key, indexed |
+| `status`       | boolean   | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
 [`votable_id`, `votable_type`], polymorphic association
+`voter_id` references `users` table
+`status` [true, false]
 
 
 

@@ -66,7 +66,9 @@ joins table with `users`, `questions`
 | `updated_at`    | datetime  | not null                       |
 
 [`votable_id`, `votable_type`], polymorphic association
+
 `voter_id` references `users` table
+
 `status` [true, false]
 
 

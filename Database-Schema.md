@@ -18,7 +18,6 @@
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
 | `body`        | text      | not null                       |
-| `reputation`  | integer   | default: 0                     |
 | `category_id` | integer   | not null, foreign_key, indexed |
 | `author_id`   | integer   | not null, foreign key, indexed |
 | `created_at`  | datetime  | not null                       |
@@ -44,7 +43,6 @@
 | `id`          | integer   | not null, primary key         |
 | `author_id`   | integer   | not null, foreign key, indexed|
 | `question_id` | integer   | not null, foreign key, indexed|
-| `reputation`  | integer   | default: 0                     |
 | `body`        | text      | not null                      |
 | `created_at`  | datetime  | not null                      |
 | `updated_at`  | datetime  | not null                      |

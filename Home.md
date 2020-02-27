@@ -9,3 +9,5 @@ Stack Flow (Stack Overflow clone) is a site for programmers which features quest
 * [Database Schema](https://github.com/sushilt553/Stack-Flow/wiki/Database-Schema)
 
 * [Sample State](https://github.com/sushilt553/Stack-Flow/wiki/Sample-State)
+
+[Frontend Routes](https://github.com/sushilt553/Stack-Flow/wiki/Frontend-Routes)

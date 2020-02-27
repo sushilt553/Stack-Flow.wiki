@@ -1,5 +1,5 @@
 
-# **`users`**
+## **`users`**
 
 | column name     | data type | details                     |
 |-----------------|-----------|-----------------------------|
@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-# **`questions`**
+## **`questions`**
 
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
@@ -25,7 +25,7 @@
 
 `author_id` references `users`
 
-# **`categories`**
+## **`categories`**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -36,7 +36,7 @@
 | `updated_at`  | datetime  | not null              |
 
 
-# **`answers`**
+## **`answers`**
 
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
@@ -53,7 +53,7 @@ joins table with `users`, `questions`
 
 `question_id` references `questions`
 
-# **`votes`**
+## **`votes`**
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|

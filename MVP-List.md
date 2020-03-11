@@ -26,8 +26,8 @@ Stack Flow (Stack Overflow clone) is a site for programmers which features quest
 * Vote count is displayed for each question/answer.
 
 **6. Taggings and Tags (03/10/2020-03/10/2020, 1 Day)**
-*Logged in users can tag their questions.
-*Logged in users can display questions under specific tag(s).
+* Logged in users can tag their questions.
+* Logged in users can display questions under specific tag(s).
 
 **6. Search for questions (03/10/2020 - 03/11/2020, 1 Days)**
 * Users can search for questions by title or category.

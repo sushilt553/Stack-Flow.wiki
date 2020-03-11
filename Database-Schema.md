@@ -19,7 +19,7 @@
 | `title`       | string    | not null                       |
 | `body`        | text      | not null                       |
 | `author_id`   | integer   | not null, foreign_key, indexed |
-| `views`       | integer   |                                |
+| `views`       | integer   | default: 0                               |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 

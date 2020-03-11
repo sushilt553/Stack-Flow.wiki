@@ -26,5 +26,12 @@
 * `DELETE /api/answers/:id` - delete an answer
 
 ### `votes`
-* `POST /api/questions/:id/votes` - upvote/downvote a question
-* `POST /api/answers/:id/votes` - upvote/downvote an answer
+* `POST /api/questions/:question_id/votes` - upvote/downvote a question
+* `POST /api/answers/:answer_id/votes` - upvote/downvote an answer
+
+### `search`
+* `GET /api/search` - filter questions by tags searched.
+
+### `tags`
+* `GET /api/tags` - returns all tags.
+* `GET /api/tags/:id` - returns a tag with associated questions.

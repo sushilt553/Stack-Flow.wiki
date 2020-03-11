@@ -25,11 +25,12 @@ Stack Flow (Stack Overflow clone) is a site for programmers which features quest
 * Logged in users cannot upvote/downvote question/answer more than once.
 * Vote count is displayed for each question/answer.
 
-**6. Taggings and Tags (03/10/2020-03/10/2020, 1 Day)**
+**6. Taggings/Tags/Views (03/10/2020-03/10/2020, 1 Day)**
 * Logged in users can tag their questions.
 * Logged in users can display questions under specific tag(s).
+* Logged in users can see the number of times the questions have been viewed.
 
-**6. Search for questions (03/10/2020 - 03/11/2020, 1 Days)**
+**6. Search for questions (03/11/2020 - 03/11/2020, 1 Day)**
 * Users can search for questions by title or category.
 
 **7. Production Readme (03/12/2020 - 03/12/2020, 1 Day)**

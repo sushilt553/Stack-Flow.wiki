@@ -18,23 +18,35 @@
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
 | `body`        | text      | not null                       |
-| `category_id` | integer   | not null, foreign_key, indexed |
-| `author_id`   | integer   | not null, foreign key, indexed |
+| `author_id`   | integer   | not null, foreign_key, indexed |
+| `views`       | integer   |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 `author_id` references `users`
 
-### **`categories`**
+### **`tags`**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
-| `description` | text      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+### **`taggings`**
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `question_id` | integer   | foreign key, not null, indexed    |
+| `tag_id`      | integer   | foreign key, not null, indexed    |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+`question_id` references `questions`
+
+`tag_id` references `tags`
 
 ### **`answers`**
 

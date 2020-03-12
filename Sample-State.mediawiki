@@ -8,6 +8,7 @@
         body: "What is programming?",
         authorId: 3,
         answerIds: [1, 2],
+        views: 10,
         voteCount: 12
       },
       2: {
@@ -15,6 +16,7 @@
         title: "JavaScript",
         body: "What is JavaScript?",
         authorId: 1,
+        views: 12,
         answerIds: [3, 4],
         voteCount: -12
       }

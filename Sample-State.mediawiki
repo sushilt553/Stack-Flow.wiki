@@ -56,7 +56,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Invalid username or password"]
+    login: ["User must be logged in to post a question"]
   },
   session: { currentUserId: 3 }
 }

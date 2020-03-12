@@ -9,9 +9,12 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
+  * `SplashPage
+
+* `/home`
   * `Home`
 
-* `/search`
+* `/search/:tags`
   * `Search`
 
 * /login
@@ -32,3 +35,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `QuestionForm`
     * `AnswerShow`
     * `AnswerForm`
+
+* `/tags`
+  * `TagIndex`
+
+* `/tags/:tagId`
+  * `TagShow`
+
+* `/search/:tags`
+  * `Search`
